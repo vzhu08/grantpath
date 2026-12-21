@@ -20,13 +20,13 @@
     "review": "node scripts/local-server.mjs"
   },
   "dependencies": {
-    "@ai-sdk/anthropic": "4.0.119",
-    "@ai-sdk/openai": "4.0.133",
-    "ai": "7.1.4",
-    "docx": "9.16.2",
+    "@ai-sdk/anthropic": "4.0.125",
+    "@ai-sdk/openai": "4.0.140",
+    "ai": "7.1.14",
+    "docx": "9.18.0",
     "mammoth": "1.13.1",
-    "next": "16.5.1",
-    "papaparse": "5.7.1",
+    "next": "16.5.3",
+    "papaparse": "5.7.2",
     "pdf-lib": "1.17.1",
     "pdfjs-dist": "6.5.438",
     "react": "19.3.1",
@@ -34,13 +34,13 @@
     "zod": "4.6.7"
   },
   "devDependencies": {
-    "@playwright/test": "1.66.0",
+    "@playwright/test": "1.66.1",
     "@types/node": "26.6.12",
-    "@types/papaparse": "5.5.2",
-    "@types/react": "19.3.3",
+    "@types/papaparse": "5.5.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "fflate": "0.8.4",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "6.0.3",
     "vitest": "5.1.2"
   }
